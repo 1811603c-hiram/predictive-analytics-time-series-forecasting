@@ -1,5 +1,5 @@
 
-# Tested with Python 3.13.18 in Google Colab
+# Requerimientos de versiones:
 
 numpy==2.4.6
 pandas==2.2.3
